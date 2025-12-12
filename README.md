@@ -1,24 +1,46 @@
-# URL Shortener Project - Midterm
+# Midterm Final Checklist
+
+This README **must remain in your repository** and **must be fully completed** before submitting the midterm.
 
 ## 1. API Test Coverage Table
 
-| API Endpoint / Feature       | Implemented & Tested By |
-|------------------------------|-------------------------|
-| **POST /urls** (Create)      | Student 1               |
-| **GET /u/{code}** (Redirect) | Student 1               |
-| **GET /urls** (List All)     | Student 2               |
-| **DELETE /urls/{code}** | Student 2               |
+Fill in the second column with the **name of the student** who implemented and tested each API.
 
-## 2. Code Generation Method
+| API Endpoint / Feature       | Implemented & Tested By (Student Name) |
+|------------------------------|----------------------------------------|
+| **POST /urls** (Create)      | [Student 1 Name]                       |
+| **GET /u/{code}** (Redirect) | [Student 1 Name]                       |
+| **GET /urls** (List All)     | [Student 2 Name]                       |
+| **DELETE /urls/{code}** | [Student 2 Name]                       |
+
+## 2. Code Generation Method (Section 6.4)
+
+Check the method you used to generate the short code:
+
 - [x] **1. Random Generation**
-- [ ] 2. ID Base62
-- [ ] 3. Hash-based
+- [ ] **2. ID Base62 Conversion**
+- [ ] **3. Hash-based Generation**
 
-## 3. Bonus User Story: TTL
+*(Only select the one you actually implemented.)*
+
+## 3. Bonus User Story: TTL (Expiration Time for Shortened Links)
+
+If you implemented the bonus user story, mark the box and complete the required details.
+
 - [x] **TTL Feature Implemented**
-- **ENV variable:** `APP_TTL_MINUTES=24`
-- **Location:** `app/services/url_service.py` -> `cleanup_expired_links()`
-- **Trigger:** Run `python cleanup_script.py`
 
-## 4. Postman Collection
-Screenshots and JSON collection are located in `/postman` directory.
+**If checked, fill in the following information:**
+
+- **ENV variable or config key used:**
+  `APP_TTL_MINUTES=24`
+
+- **Location of TTL Logic (File + Function):**
+  File: `app/services/url_service.py`
+  Function: `cleanup_expired_links()`
+
+- **How TTL cleanup is triggered:**
+  You must write a Command that removes expired links.
+  
+  **Command execution method:**
+  ```bash
+  python cleanup_script.py
