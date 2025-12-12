@@ -8,10 +8,10 @@ Fill in the second column with the **name of the student** who implemented and t
 
 | API Endpoint / Feature       | Implemented & Tested By (Student Name) |
 |------------------------------|----------------------------------------|
-| **POST /urls** (Create)      | [Student 1 Name]                       |
-| **GET /u/{code}** (Redirect) | [Student 1 Name]                       |
-| **GET /urls** (List All)     | [Student 2 Name]                       |
-| **DELETE /urls/{code}** | [Student 2 Name]                       |
+| **POST /urls** (Create)      | رزیتا جمال زاده                        |
+| **GET /u/{code}** (Redirect) | رزیتا جمال زاده                        |
+| **GET /urls** (List All)     | محمد جواد ده فروز                      |
+| **DELETE /urls/{code}** | محمد جواد ده فروز                      |
 
 ## 2. Code Generation Method (Section 6.4)
 
