@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 
 from app.core.config import settings
 from app.core.database import Base
+from app.models.url import URLItem
 target_metadata = Base.metadata
 
 config = context.config
