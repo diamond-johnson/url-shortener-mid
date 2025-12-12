@@ -1,6 +1,6 @@
 from pydantic import BaseModel, HttpUrl
 from datetime import datetime
-from typing import Optional, Any
+from typing import List
 
 class URLBase(BaseModel):
     original_url: HttpUrl
@@ -18,3 +18,7 @@ class URLInfo(URLBase):
 class URLResponse(BaseModel):
     status: str
     data: URLInfo
+
+class URLListResponse(BaseModel):
+    status: str
+    data: List[URLInfo]
